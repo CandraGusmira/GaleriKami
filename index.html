@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Kami</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">
+            <i class="fas fa-camera">GaleriKami</i>
+        </div>
+
+        <div class="themeBtn">
+            <i class="fa fa-moon"></i>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Galeri Candra & Nanda</h1>
+        <p>Berbagai Koleksi penting kami berdua.</p>
+    </section>
+
+    <section class="filter">
+        <button class="active" data-filter="all">Semua</button>
+        <button data-filter="candra">Candra</button>
+        <button data-filter="nanda">Nanda</button>
+        <button data-filter="berdua">Berdua</button>
+    </section>
+
+    <section class="galeri">
+        <div class="card berdua">
+            <img src="images/berdua/1.jpeg">
+        </div>
+        
+        <div class="card nanda">
+            <img src="images/berdua/11.jpeg">
+        </div>
+
+        <div class="card berdua">
+            <img src="images/berdua/2.jpeg">
+        </div>
+
+        <div class="card nanda">
+            <img src="images/nanda/8.jpeg">
+        </div>
+
+        <div class="card berdua">
+            <img src="images/berdua/3.jpeg">
+        </div>
+
+        <div class="card nanda">
+            <img src="images/nanda/7.jpeg">
+        </div>
+
+        <div class="card nanda">
+            <img src="images/nanda/4.jpeg">
+        </div>
+        
+        <div class="card nanda">
+            <img src="images/nanda/5.jpeg">
+        </div>
+
+        <div class="card berdua">
+            <img src="images/berdua/12.jpeg">
+        </div>
+
+        <div class="card candra">
+            <img src="images/candra/9.jpeg">
+        </div>
+
+        <div class="card candra">
+            <img src="images/candra/10.jpeg">
+        </div>
+
+        <div class="card candra">
+            <img src="images/candra/13.jpeg">
+        </div>
+
+    </section>
+
+    <div class="modal">
+        <span id="close">&times;</span>
+        <img id="preview">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+</html>
